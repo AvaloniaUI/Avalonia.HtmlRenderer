@@ -1,8 +1,8 @@
 <Solution>
   <Folder Name="/Build/">
-    <File Path=".github/workflows/main.yml" />
-    <File Path="build/avalonia.snk" />
-    <File Path="build/icon.png" />
+    <File Path=".github/workflows/contribution-bot.yml" />
+    <File Path=".github/workflows/nightly.yml" />
+    <File Path=".github/workflows/release.yml" />
     <File Path="Directory.Build.props" />
     <File Path="Directory.Build.targets" />
     <File Path="Directory.Packages.props" />

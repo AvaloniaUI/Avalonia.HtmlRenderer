@@ -1,0 +1,33 @@
+name: Release
+
+on:
+  push:
+    branches: [ "release/*.*.*" ]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    uses: AvaloniaUI/build-common/.github/workflows/library-cicd.yml@main
+    with:
+      global_json_file: global.json
+      validate_release_branch: true
+      push_package: 'false'
+
+  # library-cicd.yml can't use environment-specific secrets, so push from here.
+  push:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: release
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: nupkg
+          path: ./nupkgs
+      - name: Push to Release Manager
+        run: dotnet nuget push './nupkgs/*.nupkg' --api-key '${{ secrets.RELEASE_MANAGER_API_KEY }}' --source '${{ vars.RELEASE_MANAGER_UPLOAD_URL }}'
