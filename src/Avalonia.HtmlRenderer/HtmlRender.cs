@@ -80,7 +80,7 @@ namespace TheArtOfDev.HtmlRenderer.Avalonia
         /// If <paramref name="combineWithDefault"/> is true the parsed css blocks are added to the 
         /// default css data (as defined by W3), merged if class name already exists. If false only the data in the given stylesheet is returned.
         /// </summary>
-        /// <seealso cref="http://www.w3.org/TR/CSS21/sample.html"/>
+        /// <seealso href="http://www.w3.org/TR/CSS21/sample.html"/>
         /// <param name="stylesheet">the stylesheet source to parse</param>
         /// <param name="combineWithDefault">true - combine the parsed css data with default css data, false - return only the parsed css data</param>
         /// <returns>the parsed css data</returns>

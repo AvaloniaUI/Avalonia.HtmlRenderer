@@ -59,7 +59,7 @@ namespace TheArtOfDev.HtmlRenderer.Demo.Avalonia
             var stream = await file.OpenWriteAsync();
 #endif
             
-            _generatedImage?.Save(stream);
+            _generatedImage?.Save(stream, PngBitmapEncoderOptions.Default);
 
             await stream.FlushAsync();
         }
