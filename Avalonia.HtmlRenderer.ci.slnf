@@ -1,0 +1,11 @@
+{
+  "solution": {
+    "path": "Avalonia.HtmlRenderer.slnx",
+    "projects": [
+      "demo\\Avalonia\\HtmlRenderer.Demo.Avalonia.Desktop\\HtmlRenderer.Demo.Avalonia.Desktop.csproj",
+      "demo\\Avalonia\\HtmlRenderer.Demo.Avalonia\\HtmlRenderer.Demo.Avalonia.csproj",
+      "demo\\Common\\HtmlRenderer.Demo.Common.csproj",
+      "src\\Avalonia.HtmlRenderer\\Avalonia.HtmlRenderer.csproj"
+    ]
+  }
+}

@@ -20,6 +20,7 @@ using Avalonia.Controls;
 using Avalonia.Controls.Documents;
 using Avalonia.Input;
 using Avalonia.Interactivity;
+using Avalonia.Media.Imaging;
 using Avalonia.Media;
 using Avalonia.Media.TextFormatting;
 using Avalonia.Threading;
@@ -254,7 +255,7 @@ namespace TheArtOfDev.HtmlRenderer.Demo.Avalonia
                 if (img != null)
                 {
                     var tmpFile = Path.GetTempFileName();
-                    img.Save(tmpFile);
+                    img.Save(tmpFile, PngBitmapEncoderOptions.Default);
                     return string.Format("src=\"{0}\"", tmpFile);
                 }
                 return match.Value;

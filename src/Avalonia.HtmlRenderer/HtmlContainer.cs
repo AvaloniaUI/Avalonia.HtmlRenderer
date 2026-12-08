@@ -26,8 +26,8 @@ using TheArtOfDev.HtmlRenderer.Avalonia.Utilities;
 namespace TheArtOfDev.HtmlRenderer.Avalonia
 {
     /// <summary>
-    /// Low level handling of Html Renderer logic, this class is used by <see cref="HtmlParser"/>, 
-    /// <see cref="HtmlLabel"/>, <see cref="HtmlToolTip"/> and <see cref="HtmlRender"/>.<br/>
+    /// Low level handling of Html Renderer logic, this class is used by HtmlParser, 
+    /// <see cref="HtmlLabel"/>, HtmlToolTip and <see cref="HtmlRender"/>.<br/>
     /// </summary>
     /// <seealso cref="HtmlContainerInt"/>
     public sealed class HtmlContainer : IDisposable

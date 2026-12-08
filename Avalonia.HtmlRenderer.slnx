@@ -1,17 +1,19 @@
 <Solution>
   <Folder Name="/Build/">
-    <File Path=".github/workflows/main.yml" />
-    <File Path="build/avalonia.snk" />
-    <File Path="build/icon.png" />
+    <File Path=".github/workflows/contribution-bot.yml" />
+    <File Path=".github/workflows/nightly.yml" />
+    <File Path=".github/workflows/release.yml" />
     <File Path="Directory.Build.props" />
     <File Path="Directory.Build.targets" />
     <File Path="Directory.Packages.props" />
-  </Folder>
-  <Folder Name="/Build/Props/">
-    <File Path="build/Props/NullableEnable.targets" />
-    <File Path="build/Props/PackEnable.targets" />
-    <File Path="build/Props/SignEnable.targets" />
-    <File Path="build/Props/TrimmingEnable.targets" />
+    <File Path="global.json" />
+    <File Path="NuGet.Config" />
+    <Project Path="build-common/nuke/NukeExtensions.csproj">
+      <Build Project="false" />
+    </Project>
+    <Project Path="build/_build.csproj">
+      <Build Project="false" />
+    </Project>
   </Folder>
   <Folder Name="/Demo/">
     <Project Path="demo/Avalonia/HtmlRenderer.Demo.Avalonia.Android/HtmlRenderer.Demo.Avalonia.Android.csproj" />
@@ -28,6 +30,7 @@
     <File Path="html.ico" />
     <File Path="licence.md" />
     <File Path="README.md" />
+    <File Path="THIRD-PARTY-NOTICES.txt" />
   </Folder>
   <Project Path="src/Avalonia.HtmlRenderer/Avalonia.HtmlRenderer.csproj" />
 </Solution>

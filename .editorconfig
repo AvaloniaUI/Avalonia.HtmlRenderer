@@ -9,3 +9,13 @@ end_of_line = CRLF
 [*.cs]
 indent_style = space
 indent_size = 4
+
+# Vendored code: don't report broken XML documentation comments.
+[external/**.cs]
+dotnet_diagnostic.CS1570.severity = none
+dotnet_diagnostic.CS1572.severity = none
+dotnet_diagnostic.CS1573.severity = none
+dotnet_diagnostic.CS1574.severity = none
+dotnet_diagnostic.CS1584.severity = none
+dotnet_diagnostic.CS1587.severity = none
+dotnet_diagnostic.CS1734.severity = none
