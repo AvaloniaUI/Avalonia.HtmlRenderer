@@ -3,8 +3,20 @@
   <PropertyGroup>
     <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
     <Nullable>disable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
 
+  <PropertyGroup Label="Package">
+    <Description>Fully managed HTML rendering controls for Avalonia, based on the HTML-Renderer project. Displays simple HTML and CSS content without a browser engine.</Description>
+    <PackageTags>avalonia;avaloniaui;html;css;renderer;htmlrenderer;htmlpanel;htmllabel</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReleaseNotes>https://github.com/AvaloniaUI/Avalonia.HtmlRenderer/releases</PackageReleaseNotes>
+    <RepositoryUrl>https://github.com/AvaloniaUI/Avalonia.HtmlRenderer/</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EnablePackageValidation Condition="'$(PackageVersion)' != ''">true</EnablePackageValidation>
+    <PackageValidationBaselineVersion>12.0.0</PackageValidationBaselineVersion>
+  </PropertyGroup>
 
   <ItemGroup>
     <None Include="../../THIRD-PARTY-NOTICES.txt" Pack="true" Visible="false" PackagePath="" />
