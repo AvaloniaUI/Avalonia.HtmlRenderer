@@ -5,6 +5,11 @@
     <Nullable>disable</Nullable>
   </PropertyGroup>
 
+
+  <ItemGroup>
+    <None Include="../../THIRD-PARTY-NOTICES.txt" Pack="true" Visible="false" PackagePath="" />
+  </ItemGroup>
+
   <ItemGroup>
     <EmbeddedResource Include="../../external/HtmlRenderer/Core/Utils/ImageError.png">
       <LogicalName>TheArtOfDev.HtmlRenderer.Core.Utils.ImageError.png</LogicalName>

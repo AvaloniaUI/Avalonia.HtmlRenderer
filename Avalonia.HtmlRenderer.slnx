@@ -28,6 +28,7 @@
     <File Path="html.ico" />
     <File Path="licence.md" />
     <File Path="README.md" />
+    <File Path="THIRD-PARTY-NOTICES.txt" />
   </Folder>
   <Project Path="src/Avalonia.HtmlRenderer/Avalonia.HtmlRenderer.csproj" />
 </Solution>
